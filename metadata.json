@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Our Universe",
+  "description": "A premium, private digital sanctuary for Hamza and Anne, combining luxury design with intimate memory keeping and real-time connection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
